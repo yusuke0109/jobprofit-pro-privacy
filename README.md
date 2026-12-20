@@ -61,3 +61,17 @@ This Privacy Policy may be updated when app features or functionality change.
 ### 7. Contact
 
 For questions regarding this Privacy Policy, please use the app support contact listed on the App Store.
+
+## サポート / Support
+
+### 日本語
+
+JobProfit Proの操作方法、不具合、アプリ内購入、ご要望などに関するお問い合わせは、以下のメールアドレスまでご連絡ください。
+
+メール：yk.apps.contact@gmail.com
+
+### English
+
+For questions about JobProfit Pro, technical issues, in-app purchases, feedback, or feature requests, please contact us at the following email address.
+
+Email: yk.apps.contact@gmail.com
